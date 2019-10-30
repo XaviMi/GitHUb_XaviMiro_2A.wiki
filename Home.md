@@ -1,15 +1,15 @@
-# Welcome to the GitHUb_XaviMiro_2A wiki!
-### Esta es mi Wiki
-* sdkfjhgkdfg
-* sdfgdfg
-1. sadfsfd
-2. sdfad
-3. sadfsfd
+# INITIAL D WIKI
+### Characters
+* Takumi Fujiwara
+* Ryousuke Takahashi
+* Keisuki Takahashi
+* Itsuki Takeuchi
 
-[] sdfgdfg
-[] dsfgdfg
-[x] sdfgfg
 
-[![Esto es un link](https://cdn.shopify.com/s/files/1/0269/1321/products/Apple_1024x1024.jpg)](https://markdown.es/sintaxis-markdown/)
-[Página siguiente](Manzana)
+![alt text](https://cdn.myanimelist.net/images/characters/14/296425.jpg)
+
+
+[![Esto es un link](https://vignette.wikia.nocookie.net/initiald/images/e/e9/Project_D.png/revision/latest/scale-to-width-down/300?cb=20140910193048)
+
+[Go to car page](Cars)
 
